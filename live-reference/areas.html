@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="icon" type="image/x-icon" href="/favicon.ico"><meta name="generator" content="Astro v6.1.9"><meta name="ploy-astro-starter-version" content="1.0.0"><title>404 - Page Not Found | AIR-N-TECH</title><meta name="description" content="The page you requested could not be found."/><meta name="robots" content="noindex, nofollow"/><link rel="canonical" href="https://airntechpro.com/areas"/><meta property="og:type" content="website"/><meta property="og:title" content="404 - Page Not Found | AIR-N-TECH"/><meta property="og:site_name" content="AIR-N-TECH"/><meta property="og:description" content="The page you requested could not be found."/><meta property="og:url" content="https://airntechpro.com/areas"/><meta name="twitter:card" content="summary"/><meta name="twitter:title" content="404 - Page Not Found | AIR-N-TECH"/><meta name="twitter:description" content="The page you requested could not be found."/><link rel="stylesheet" href="/_ploy_static/_astro/Layout.Bzd66pUl.css"><script data-ploy-experiments="1" data-astro-rerun>window.__ployExperiments=[]</script><script data-ploy-selections="1" data-astro-rerun>window.__ploySelections=[]</script><script data-ploy-experiment-bridge="1" data-astro-rerun>window.__ployTracker="engine";(function(){
+  var EVENT="experiment.exposed";
+  function isArray(v){return Object.prototype.toString.call(v)==="[object Array]"}
+  function assignments(){
+    var raw=window.__ployExperiments;
+    return isArray(raw)?raw:[];
+  }
+  /* Legacy calls maybeExpose() in its own boot() and onNavigate(). Emitting
+     here too would double every visitor count on the sites that already work.
+     An unknown tracker emits: a duplicate exposure is dedupable after the
+     fact, a missing one is unrecoverable. */
+  function ownsExposure(){return window.__ployTracker!=="legacy"}
+  /* Hands the event to whatever window.ploy currently is, mirroring the stub's
+     own rules (CONTRACT section 3). A track method is honoured only alongside
+     a stub/engine marker: a customer object may carry its own unrelated track,
+     and handing Ploy's exposure to that function would lose it silently. */
+  /* The exposure event carries its own payload: the page-rendered assignment
+     globals, echoed back so analysis reads the exposure row alone. */
+  function payload(list){
+    var visitor=window.__ployExperimentVisitor;
+    return {experiments:list,experimentVisitorId:typeof visitor==="string"?visitor:""}
+  }
+  function deliver(props){
+    var ploy=window.ploy;
+    if(ploy&&typeof ploy.track==="function"&&(ploy.__loaded||ploy.SNIPPET_VERSION)){
+      ploy.track(EVENT,props);return true
+    }
+    /* No tracker yet — this script runs first by construction. The stub
+       preserves a pre-existing queue rather than reassigning it, and the
+       engine drains that queue BEFORE its boot page() call, which is what
+       puts the exposure ahead of page.viewed with no ordering hack.
+       ARRAY only, deliberately: the stub picks its queue with
+       Array.isArray(ploy) ? ploy : ploy.__ployq, so a site-owned object
+       carrying its own push would swallow the exposure into a structure
+       nothing drains, and report success doing it. */
+    if(isArray(ploy)){ploy.push(["track",EVENT,props]);return true}
+    /* A customer value we must not call .push on — side-queue it exactly
+       where the stub looks. Functions included: the stub reuses a
+       function-valued global too (CONTRACT section 3), so treating one as
+       absent here would clobber it before the stub ever sees it. */
+    if(ploy&&(typeof ploy==="object"||typeof ploy==="function")){
+      var q=ploy.__ployq=ploy.__ployq||[];
+      q.push(["track",EVENT,props]);return true
+    }
+    window.ploy=[];
+    window.ploy.push(["track",EVENT,props]);
+    return true
+  }
+  if(!ownsExposure())return;
+  var list=assignments();
+  /* No assignments means this page has no experiment and never will without a
+     fresh document — the globals are server-injected per request. Bail before
+     touching anything global: this script ships on EVERY page the engine
+     serves, and the overwhelming majority have no experiment on them. */
+  if(!list.length)return;
+  /* Once per boot, no dedupe machinery: the script re-runs on document
+     transitions and fires again, which analysis collapses per visitor. A
+     dropped exposure is unrecoverable; a duplicate is free. */
+  try{deliver(payload(list))}catch(e){}
+})();</script><script data-ploy-analytics="1">(()=>{(function(){let e=window;if(e.__ployAnalyticsInstalled)return;e.__ployAnalyticsInstalled=!0;let o=e.ploy,t=o&&(typeof o==="object"||typeof o==="function")?o:e.ploy=[];if(t.__loaded)return;let l=Array.isArray(t)?t:t.__ployq=t.__ployq||[];t.SNIPPET_VERSION="1";let s=["track","identify","page","group","reset","ready","on","consent"];t.methods=s,t.factory=function(n){return function(...a){return a.unshift(n),l.push(a),t}};for(let n=0;n<s.length;n++)t[s[n]]=t.factory(s[n]);let i=e.__ployEngineSrc,r=document.createElement("script");r.async=!0,r.src=typeof i==="string"&&/^\/_p\/[0-9A-Za-z][0-9A-Za-z.-]*\.js$/.test(i)?i:"/_p/v1.js";let c=document.getElementsByTagName("script")[0];if(c&&c.parentNode)c.parentNode.insertBefore(r,c);else(document.head||document.documentElement).appendChild(r)})();})();</script></head> <body>  <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(()=>{var e=async t=>{await(await t())()};(self.Astro||(self.Astro={})).load=e;window.dispatchEvent(new Event("astro:load"));})();</script><script>(()=>{var A=Object.defineProperty;var C=(i,o,a)=>o in i?A(i,o,{enumerable:!0,configurable:!0,writable:!0,value:a}):i[o]=a;var l=(i,o,a)=>C(i,typeof o!="symbol"?o+"":o,a);var E=new Set(["__proto__","constructor","prototype"]);{let i={0:t=>y(t),1:t=>a(t),2:t=>new RegExp(t),3:t=>new Date(t),4:t=>new Map(a(t)),5:t=>new Set(a(t)),6:t=>BigInt(t),7:t=>new URL(t),8:t=>new Uint8Array(t),9:t=>new Uint16Array(t),10:t=>new Uint32Array(t),11:t=>Number.POSITIVE_INFINITY*t},o=t=>{let[h,e]=t;return h in i?i[h](e):void 0},a=t=>t.map(o),y=t=>typeof t!="object"||t===null?t:Object.fromEntries(Object.entries(t).map(([h,e])=>[h,o(e)]));class f extends HTMLElement{constructor(){super(...arguments);l(this,"Component");l(this,"hydrator");l(this,"hydrate",async()=>{var b;if(!this.hydrator||!this.isConnected)return;let e=(b=this.parentElement)==null?void 0:b.closest("astro-island[ssr]");if(e){e.addEventListener("astro:hydrate",this.hydrate,{once:!0});return}let c=this.querySelectorAll("astro-slot"),n={},p=this.querySelectorAll("template[data-astro-template]");for(let r of p){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("data-astro-template")||"default"]=r.innerHTML,r.remove())}for(let r of c){let s=r.closest(this.tagName);s!=null&&s.isSameNode(this)&&(n[r.getAttribute("name")||"default"]=r.innerHTML)}let u;try{u=this.hasAttribute("props")?y(JSON.parse(this.getAttribute("props"))):{}}catch(r){let s=this.getAttribute("component-url")||"<unknown>",v=this.getAttribute("component-export");throw v&&(s+=` (export ${v})`),console.error(`[hydrate] Error parsing props for component ${s}`,this.getAttribute("props"),r),r}let d;await this.hydrator(this)(this.Component,u,n,{client:this.getAttribute("client")}),this.removeAttribute("ssr"),this.dispatchEvent(new CustomEvent("astro:hydrate"))});l(this,"unmount",()=>{this.isConnected||this.dispatchEvent(new CustomEvent("astro:unmount"))})}disconnectedCallback(){document.removeEventListener("astro:after-swap",this.unmount),document.addEventListener("astro:after-swap",this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute("await-children")||document.readyState==="interactive"||document.readyState==="complete")this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener("DOMContentLoaded",e),c.disconnect(),this.childrenConnectedCallback()},c=new MutationObserver(()=>{var n;((n=this.lastChild)==null?void 0:n.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue==="astro:end"&&(this.lastChild.remove(),e())});c.observe(this,{childList:!0}),document.addEventListener("DOMContentLoaded",e)}}async childrenConnectedCallback(){let e=this.getAttribute("before-hydration-url");e&&await import(e),this.start()}async start(){let e=JSON.parse(this.getAttribute("opts")),c=this.getAttribute("client");if(Astro[c]===void 0){window.addEventListener(`astro:${c}`,()=>this.start(),{once:!0});return}try{await Astro[c](async()=>{let n=this.getAttribute("renderer-url"),[p,{default:u}]=await Promise.all([import(this.getAttribute("component-url")),n?import(n):()=>()=>{}]),d=this.getAttribute("component-export")||"default";if(d.includes(".")){this.Component=p;for(let m of d.split(".")){if(E.has(m)||!this.Component||typeof this.Component!="object"&&typeof this.Component!="function"||!Object.hasOwn(this.Component,m))throw new Error(`Invalid component export path: ${d}`);this.Component=this.Component[m]}}else{if(E.has(d))throw new Error(`Invalid component export path: ${d}`);this.Component=p[d]}return this.hydrator=u,this.hydrate},e,this)}catch(n){console.error("[astro-island] Error hydrating %s",this.getAttribute("component-url"),n)}}attributeChangedCallback(){this.hydrate()}}l(f,"observedAttributes",["props"]),customElements.get("astro-island")||customElements.define("astro-island",f)}})();</script><astro-island uid="ShSH" prefix="r2" component-url="/_ploy_static/_astro/not-found.nNOzDlGV.js" component-export="NotFoundPage" renderer-url="/_ploy_static/_astro/client.CRr4o5nz.js" props="{}" ssr client="load" opts="{&quot;name&quot;:&quot;NotFoundPage&quot;,&quot;value&quot;:true}" await-children><div class="min-h-screen bg-ploy-background-primary text-ploy-text-primary flex items-center justify-center"><div class="text-center space-y-6 px-6"><h1 class="font-heading typography-heading text-4xl md:text-6xl lg:text-7xl">404</h1><p class="text-lg md:text-xl lg:text-2xl text-ploy-text-secondary max-w-md mx-auto">This page doesn&#x27;t exist.</p><a href="/" class="mt-4 inline-flex items-center justify-center rounded-md border border-ploy-border-primary px-4 py-2 text-sm md:text-base lg:text-lg transition-colors hover:bg-ploy-neutral-primary-s2">Go home</a></div></div><!--astro:end--></astro-island>  </body></html>
