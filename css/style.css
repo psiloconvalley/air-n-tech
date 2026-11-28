@@ -180,13 +180,18 @@ a {
   justify-content: center;
   gap: 0.6rem;
   font-size: 0.75rem; /* ~13.5px */
-  font-weight: 500;
+  font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   padding: 1rem 1.75rem;
   border: 1px solid transparent;
   cursor: pointer;
   white-space: nowrap;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn:active {
+  transform: scale(0.98);
 }
 
 .btn-primary {
@@ -394,6 +399,20 @@ a {
   background-color: var(--bg-primary);
   display: flex;
   flex-direction: column;
+  transition: background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hairline-card:hover {
+  background-color: #f2f2ee;
+}
+
+.hairline-card:hover .text-link {
+  transform: translateX(5px);
+  color: #000000;
+}
+
+.card-dark:hover {
+  background-color: #1c2024;
 }
 
 .card-num {
@@ -425,10 +444,15 @@ a {
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: opacity 0.2s ease, transform 0.2s ease;
 }
 
 .text-link:hover {
-  opacity: 0.65;
+  opacity: 0.75;
+  transform: translateX(3px);
 }
 
 /* Dark Grid Variant */
@@ -483,10 +507,15 @@ a {
   flex-direction: column;
   justify-content: space-between;
   min-height: 135px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
 .area-cell:hover {
-  background-color: var(--bg-secondary);
+  background-color: #f2f2ee;
+}
+
+.area-cell:hover .area-title {
+  color: #000000;
 }
 
 .area-title {
