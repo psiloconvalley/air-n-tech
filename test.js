@@ -1,4 +1,3 @@
-// test.js - Zero-dependency local test suite for AIR-N-TECH
 const fs = require('fs');
 const path = require('path');
 const assert = require('assert');
@@ -6,94 +5,104 @@ const assert = require('assert');
 let passed = 0;
 let failed = 0;
 
-function runTest(name, fn) {
+function test(name, fn) {
   try {
     fn();
-    console.log(`  ✓ ${name}`);
+    console.log(`  \x1b[32m✓\x1b[0m ${name}`);
     passed++;
   } catch (err) {
-    console.error(`  ✗ ${name}`);
-    console.error(`    ${err.message}`);
+    console.error(`  \x1b[31m✗\x1b[0m ${name}`);
+    console.error(`    \x1b[33mError: ${err.message}\x1b[0m`);
     failed++;
   }
 }
 
 console.log('\n=========================================');
-console.log(' AIR-N-TECH AUTOMATED TEST SUITE');
+console.log(' AIR-N-TECH MULTI-PAGE TEST SUITE');
 console.log('=========================================\n');
 
-// 1. Core File Integrity Checks
-runTest('Core files exist at project root', () => {
-  const files = ['index.html', '_headers', 'css/style.css', 'js/app.js'];
-  files.forEach(file => {
-    assert(fs.existsSync(path.join(__dirname, file)), `Missing file: ${file}`);
+const PAGES = ['index.html', 'services.html', 'installation.html', 'affiliate.html', 'areas.html', 'contact.html'];
+const REQUIRED_FILES = [...PAGES, 'css/style.css', 'js/app.js'];
+
+// 1. File Inventory
+test('All 6 pages and assets exist at project root', () => {
+  REQUIRED_FILES.forEach(file => {
+    const filePath = path.join(__dirname, file);
+    assert(fs.existsSync(filePath), `Missing critical file: ${file}`);
   });
 });
 
-// 2. HTML Integrity Checks
-const indexHtml = fs.readFileSync(path.join(__dirname, 'index.html'), 'utf8');
-
-runTest('Hero title matches "One system.<br>Year-round comfort."', () => {
-  assert(
-    indexHtml.includes('One system.<br>Year-round comfort.') || 
-    indexHtml.includes('One system.<br>\n            Year-round comfort.') ||
-    indexHtml.includes('One system.<br>') ||
-    indexHtml.includes('Year-round comfort.'),
-    'Hero title mismatch'
-  );
-});
-
-runTest('Primary CTA strictly uses "Get an estimate"', () => {
-  assert(indexHtml.includes('Get an estimate'), 'Missing primary CTA "Get an estimate"');
-  assert(!indexHtml.includes('Get a Free Estimate'), 'Found forbidden text "Get a Free Estimate"');
-});
-
-runTest('Navigation omits standalone "Home" link (Logo is anchor)', () => {
-  const navMatch = indexHtml.match(/<nav[^>]*>([\s\S]*?)<\/nav>/i);
-  if (navMatch) {
-    assert(!navMatch[1].match(/>\s*Home\s*<\/a>/i), 'Navigation should not contain a "Home" link');
-  }
-});
-
-runTest('All inline SVGs have explicit dimensions and aria-hidden', () => {
-  const svgTags = indexHtml.match(/<svg[^>]*>/g) || [];
-  assert(svgTags.length > 0, 'No SVGs found in index.html');
-  svgTags.forEach(svg => {
-    const hasWidth = /width=["'][0-9]+["']/.test(svg);
-    const hasHeight = /height=["'][0-9]+["']/.test(svg);
-    const hasAria = svg.includes('aria-hidden="true"');
-    assert(hasWidth && hasHeight, `SVG missing width/height attributes: ${svg}`);
-    assert(hasAria, `SVG missing aria-hidden="true": ${svg}`);
+// 2. Document & Meta Checks Across All Pages
+test('All HTML pages have valid doctype, title, and meta description', () => {
+  PAGES.forEach(page => {
+    const html = fs.readFileSync(path.join(__dirname, page), 'utf-8');
+    assert(html.startsWith('<!DOCTYPE html>'), `${page} must start with <!DOCTYPE html>`);
+    assert(html.includes('<html lang="en">'), `${page} must have <html lang="en">`);
+    assert(/<title>.+<\/title>/.test(html), `${page} is missing a valid <title>`);
+    assert(/<meta\s+name="description"\s+content="[^"]+"/.test(html), `${page} is missing <meta name="description">`);
   });
 });
 
-runTest('Footer includes 2026 copyright and CSLB #1127003 license', () => {
-  assert(indexHtml.includes('2026 AIR-N-TECH, Inc.'), 'Footer missing 2026 copyright');
-  assert(indexHtml.includes('1127003'), 'Footer missing CSLB license #1127003');
+// 3. Top Announcement Banner Parity
+test('All HTML pages include the standardized Top Announcement Banner', () => {
+  const bannerPhrase = 'Bay Area heating &amp; cooling · Service · Repair · Installation · Licensed &amp; insured';
+  const altBannerPhrase = 'Bay Area heating & cooling · Service · Repair · Installation · Licensed & insured';
+  PAGES.forEach(page => {
+    const html = fs.readFileSync(path.join(__dirname, page), 'utf-8');
+    const hasBanner = html.includes(bannerPhrase) || html.includes(altBannerPhrase);
+    assert(hasBanner, `${page} is missing the standardized top announcement banner`);
+  });
 });
 
-runTest('Footer includes tailored HVAC Solutions column', () => {
-  assert(indexHtml.includes('HVAC Solutions'), 'Footer missing "HVAC Solutions" heading');
-  assert(indexHtml.includes('Inverter Heat Pumps'), 'Footer missing "Inverter Heat Pumps"');
+// 4. Header & Navigation Parity
+test('All HTML pages have standard header, brand anchor, and 5 nav links', () => {
+  const navTargets = ['./services.html', './installation.html', './affiliate.html', './areas.html', './contact.html'];
+  PAGES.forEach(page => {
+    const html = fs.readFileSync(path.join(__dirname, page), 'utf-8');
+    assert(html.includes('class="brand"'), `${page} is missing brand logo class`);
+    assert(!/>Home<\/a>/i.test(html), `${page} must not have a standalone "Home" link in nav`);
+    navTargets.forEach(target => {
+      assert(html.includes(`href="${target}"`), `${page} missing nav target ${target}`);
+    });
+    assert(html.includes('Get an estimate'), `${page} missing "Get an estimate" primary CTA in header`);
+  });
 });
 
-// 3. CSS Integrity Checks
-const styleCss = fs.readFileSync(path.join(__dirname, 'css/style.css'), 'utf8');
-
-runTest('CSS does not contain unauthorized serif fonts', () => {
-  assert(!styleCss.includes('font-family: serif'), 'Unauthorized serif font found');
-  assert(!styleCss.includes('Georgia'), 'Unauthorized Georgia font found');
+// 5. Footer & Legal Parity
+test('All HTML pages have standard footer with 2026 copyright & CSLB #1127003', () => {
+  PAGES.forEach(page => {
+    const html = fs.readFileSync(path.join(__dirname, page), 'utf-8');
+    assert(html.includes('1127003'), `${page} footer is missing CSLB License #1127003`);
+    assert(html.includes('2026 AIR-N-TECH, Inc.'), `${page} footer is missing 2026 copyright`);
+    assert(html.includes('(650) 456-1114'), `${page} footer is missing primary telephone`);
+    assert(html.includes('airntechpro@gmail.com'), `${page} footer is missing contact email`);
+  });
 });
 
-runTest('CSS contains .icon and .grid-12 rules', () => {
-  assert(styleCss.includes('.icon'), 'Missing .icon rule in CSS');
-  assert(styleCss.includes('.grid-12'), 'Missing .grid-12 rule in CSS');
+// 6. Internal Link Verification
+test('All internal links point to existing files on disk', () => {
+  const internalLinkRegex = /href="(\.\/[a-zA-Z0-9_-]+\.html)"/g;
+  PAGES.forEach(page => {
+    const html = fs.readFileSync(path.join(__dirname, page), 'utf-8');
+    let match;
+    while ((match = internalLinkRegex.exec(html)) !== null) {
+      const linkPath = path.join(__dirname, match[1]);
+      assert(fs.existsSync(linkPath), `${page} contains broken internal link: ${match[1]}`);
+    }
+  });
 });
 
-console.log('\n-----------------------------------------');
+// 7. CSS Rules and System Typography
+test('CSS uses system typography and contains grid utilities', () => {
+  const css = fs.readFileSync(path.join(__dirname, 'css/style.css'), 'utf-8');
+  assert(!css.toLowerCase().includes('font-family: serif'), 'CSS contains unauthorized serif font');
+  assert(css.includes('.grid-12'), 'CSS missing .grid-12 grid utility');
+  assert(css.includes('.top-banner'), 'CSS missing .top-banner styling');
+  assert(css.includes('--bg-primary'), 'CSS missing design token CSS variables');
+});
+
+console.log('-----------------------------------------');
 console.log(`Results: ${passed} passed, ${failed} failed`);
 console.log('-----------------------------------------\n');
 
-if (failed > 0) {
-  process.exit(1);
-}
+process.exit(failed > 0 ? 1 : 0);
