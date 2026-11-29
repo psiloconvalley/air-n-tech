@@ -1,4 +1,4 @@
-/* Top Announcement Banner */
+	/* Top Announcement Banner */
 .top-banner {
   background-color: var(--bg-inverse);
   color: var(--text-inverse-muted);
@@ -40,9 +40,9 @@
 
   --border-light: #e4e4e0;
   --border-dark: #26292e;
-
-  --container-width: 1360px;
-  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+ --container-width: 1360px;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-mono: ui-monospace, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 }
 
 /* Elevated root size for clean Scandinavian legibility */
@@ -51,6 +51,7 @@ html {
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
@@ -145,16 +146,16 @@ a {
 .eyebrow-inverse {
   color: var(--text-inverse-muted);
 }
-
 .display-title {
-  font-size: clamp(2.35rem, 4.4vw, 3.85rem);
-  font-weight: 300;
+  font-family: var(--font-sans);
+  font-size: clamp(5.75rem, 6.75vw, 6.75rem);
+  font-weight: 295;
+  line-height: 1.00;
+  letter-spacing: -0.040em;
   text-transform: uppercase;
-  letter-spacing: 0.01em;
-  line-height: 1.12;
   color: var(--text-primary);
+  margin-bottom: 1.5rem;
 }
-
 .section-title {
   font-size: clamp(1.625rem, 2.7vw, 2.25rem);
   font-weight: 300;
@@ -914,12 +915,13 @@ a {
   .hero-image-banner {
     height: 240px;
   }
-
-  .display-title {
-    font-size: 2.15rem;
-    line-height: 1.15;
+.display-title {
+    font-size: 4.15rem; 
+    font-weight: 550;
+    line-height: 1.02;                
+    letter-spacing: -0.05em;
+    text-transform: uppercase;
   }
-
   .lead-text {
     font-size: 1rem;
     line-height: 1.55;
