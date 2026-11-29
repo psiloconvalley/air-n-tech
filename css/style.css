@@ -915,11 +915,12 @@ a {
   .hero-image-banner {
     height: 240px;
   }
-.display-title {
-    font-size: 2.15rem; 
-    font-weight: 300;
-    line-height: 1.08;                
-    letter-spacing: -0.05em;
+/* Tall, grand, razor-thin mobile title (3 sizes up) */
+  .display-title {
+    font-size: clamp(2.85rem, 9.5vw, 3.35rem); /* 3 sizes larger — fills the height */
+    font-weight: 250;                          /* Sleek, razor-thin line strokes */
+    line-height: 0.98;                         /* Tight vertical stacking */
+    letter-spacing: -0.02em;                   /* Subtle tuck for cohesive lockup */
     text-transform: uppercase;
   }
   .lead-text {
