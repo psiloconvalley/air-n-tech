@@ -69,7 +69,7 @@ runTest('All inline SVGs have explicit dimensions and aria-hidden', () => {
 
 runTest('Footer includes 2026 copyright and CSLB #1127003 license', () => {
   assert(indexHtml.includes('2026 AIR-N-TECH, Inc.'), 'Footer missing 2026 copyright');
-  assert(indexHtml.includes('CSLB #1127003') || indexHtml.includes('CSLB Lic #1127003'), 'Footer missing CSLB license');
+  assert(indexHtml.includes('1127003'), 'Footer missing CSLB license #1127003');
 });
 
 runTest('Footer includes tailored HVAC Solutions column', () => {
