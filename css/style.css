@@ -1,3 +1,21 @@
+/* Top Announcement Banner */
+.top-banner {
+  background-color: var(--bg-inverse);
+  color: var(--text-inverse-muted);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--border-dark);
+  text-align: center;
+}
+
+.top-banner-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 /* ==========================================================================
    AIR-N-TECH — Scandinavian Architectural Design System
    Monochromatic palette, hairline borders, 12-column asymmetric splits
