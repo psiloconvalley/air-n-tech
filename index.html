@@ -3,313 +3,251 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AIR-N-TECH | Bay Area HVAC & Commercial Refrigeration</title>
-  <meta name="description" content="CSLB Licensed (#1127003) residential and commercial HVAC, heat pump installation, walk-in coolers, freezers, and commercial ice makers across the San Francisco Bay Area.">
-  <link rel="stylesheet" href="./css/style.css">
-  <script src="./js/app.js" defer></script>
+  <title>AIR-N-TECH, Inc. | Heating, Air Conditioning & Ventilation | Bay Area HVAC</title>
+  <meta name="description" content="AIR-N-TECH, Inc. provides residential and commercial HVAC diagnostics, heat pump installations, AC repairs, and furnace maintenance across the San Francisco Bay Area. CSLB Licensed #1127003.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❄️</text></svg>">
 </head>
 <body>
 
-  <!-- Top Navigation -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="./index.html" class="brand" aria-label="AIR-N-TECH Home">AIR-N-TECH</a>
+  <!-- Top Announcement Bar -->
+  <div class="top-banner">
+    <div class="container top-banner-content">
+      <span>Bay Area heating & cooling · Service · Repair · Installation · Licensed & insured</span>
+    </div>
+  </div>
 
-      <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
-        <a href="./services.html" class="nav-link">Services</a>
-        <a href="./installation.html" class="nav-link">Installation</a>
-        <a href="./affiliate.html" class="nav-link">Affiliate</a>
-        <a href="./areas.html" class="nav-link">Areas</a>
-        <a href="./contact.html" class="nav-link">Contact</a>
+  <!-- Navigation Header -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="./index.html" class="brand-logo" aria-label="AIR-N-TECH Homepage">
+        <span class="logo-text">AIR-N-TECH</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="./services.html" class="nav-link">Services</a></li>
+          <li class="nav-item"><a href="./service-areas.html" class="nav-link">Service Areas</a></li>
+          <li class="nav-item"><a href="./commercial.html" class="nav-link">Commercial</a></li>
+          <li class="nav-item"><a href="./about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="./contact.html" class="nav-link">Contact</a></li>
+        </ul>
       </nav>
 
       <div class="header-actions">
-        <a href="tel:6504561114" class="header-phone icon-link">
-          <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-          </svg>
-          <span>(650) 456-1114</span>
-        </a>
-        <a href="./contact.html" class="btn btn-primary">Get an estimate</a>
-        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
-          <span></span>
-          <span></span>
+        <a href="./contact.html" class="btn btn-primary btn-sm">Get an estimate</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
         </button>
       </div>
     </div>
   </header>
 
-  <main>
-    <!-- Hero Section (Horizontal Image Top -> Content Below) -->
+  <main id="main-content">
+    <!-- Hero Section -->
     <section class="hero-section">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-eyebrow">Bay Area HVAC Engineering & Service</div>
+          <h1 class="hero-title">Engineering clean air & thermal precision across the San Francisco Bay Area.</h1>
+          <p class="hero-lead">
+            Residential and commercial heating, ventilation, and air conditioning solutions engineered for efficiency, long-term durability, and Title 24 California energy standards.
+          </p>
+          <div class="hero-actions">
+            <a href="./contact.html" class="btn btn-primary">Get an estimate</a>
+            <a href="#services" class="btn btn-outline">Explore services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Services Section -->
+    <section class="section" id="services">
       <div class="container">
-        
-        <!-- 1. Wide Horizontal Hero Banner -->
-        <div class="hero-banner-wrap">
-          <img 
-            src="./images/hero.jpg" 
-            alt="AIR-N-TECH HVAC and Commercial Refrigeration Service" 
-            class="hero-image-banner"
-          >
+        <div class="section-header">
+          <div class="eyebrow">Core Services</div>
+          <h2 class="section-title">Residential comfort & commercial systems.</h2>
+          <p class="section-subtitle">
+            Comprehensive HVAC mechanical solutions tailored to Silicon Valley, Peninsula, and East Bay microclimates.
+          </p>
         </div>
-    <!-- 2. Editorial Header Block Below Image -->
-        <div class="grid-12 hero-content-grid">
-          <div class="col-7">
-            <h1 class="display-title">One system.<br>Year-round comfort.</h1>
+
+        <div class="services-dual-grid">
+          <!-- Residential Card -->
+          <div class="service-category-card">
+            <div class="category-header">
+              <h3 class="category-title">Residential HVAC Services</h3>
+              <p class="category-desc">Custom thermal comfort systems, electric heat pump retrofits, and high-efficiency home air conditioning.</p>
+            </div>
+            <ul class="service-feature-list">
+              <li class="feature-item">
+                <span class="feature-title">Heat Pump & Inverter AC Systems</span>
+                <span class="feature-text">High-SEER2 ultra-quiet variable-capacity cooling and heating installations.</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-title">High-Efficiency Gas Furnaces</span>
+                <span class="feature-text">Reliable winter heating, dual-fuel configurations, and comprehensive safety inspections.</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-title">Duct Repair & Indoor Air Quality</span>
+                <span class="feature-text">Sealed ductwork, whole-house HEPA filtration, and MERV 13+ purification systems.</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-title">Seasonal Maintenance & Tune-Ups</span>
+                <span class="feature-text">Multi-point precision tune-ups to extend equipment longevity and lower utility bills.</span>
+              </li>
+            </ul>
+            <div class="card-action">
+              <a href="./services.html" class="inline-link">View all residential services &rarr;</a>
+            </div>
           </div>
-          <div class="col-5 hero-lead-col">
-            <p class="lead-text">
-              Complete heating, air conditioning, and heat pump services for Bay Area homes and businesses. Honest diagnostics, clean installations, and upfront estimates.
-            </p>
-            <div class="btn-group">
-              <a href="./contact.html" class="btn btn-primary">Get an estimate</a>
-              <a href="tel:6504561114" class="btn btn-secondary">
-                <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-                </svg>
-                <span>Call (650) 456-1114</span>
-              </a>
+
+          <!-- Commercial Card -->
+          <div class="service-category-card">
+            <div class="category-header">
+              <h3 class="category-title">Commercial Mechanical Services</h3>
+              <p class="category-desc">Engineered climate control and rooftop unit management for Bay Area business facilities and retail spaces.</p>
+            </div>
+            <ul class="service-feature-list">
+              <li class="feature-item">
+                <span class="feature-title">Rooftop Package Units (RTU)</span>
+                <span class="feature-text">Turnkey diagnostic, compressor overhaul, and rooftop replacement services.</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-title">VRF & Multi-Zone Systems</span>
+                <span class="feature-text">Custom multi-tenant zoning delivering independent temperature regulation per office.</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-title">Preventative Maintenance Contracts</span>
+                <span class="feature-text">Scheduled quarterly filter, belt, and coil services designed to eliminate downtime.</span>
+              </li>
+              <li class="feature-item">
+                <span class="feature-title">Tenant Improvements & Code Compliance</span>
+                <span class="feature-text">Duct redesign, economizer retrofits, and Title 24 California compliance certifications.</span>
+              </li>
+            </ul>
+            <div class="card-action">
+              <a href="./commercial.html" class="inline-link">View commercial capabilities &rarr;</a>
             </div>
           </div>
         </div>
+      </div>
+    </section>
 
-	        <!-- 3. Seamless Architectural Metrics Bar -->
-        <div class="metrics-bar">
-          <div class="metric-cell">
-            <span class="eyebrow" style="font-size: 1.05rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.45rem; letter-spacing: 0.04em;">Residential Heat Pumps</span>
-            <p class="metric-val" style="font-size: 0.92rem; color: var(--text-secondary); line-height: 1.45;">One system for home heating and cooling</p>
-          </div>
-
-          <div class="metric-cell">
-            <span class="eyebrow" style="font-size: 1.05rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.45rem; letter-spacing: 0.04em;">Right-Sized Systems</span>
-            <p class="metric-val" style="font-size: 0.92rem; color: var(--text-secondary); line-height: 1.45;">Equipment selected for your home and layout</p>
-          </div>
-
-          <div class="metric-cell">
-            <span class="eyebrow" style="font-size: 1.05rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.45rem; letter-spacing: 0.04em;">Upfront Pricing</span>
-            <p class="metric-val" style="font-size: 0.92rem; color: var(--text-secondary); line-height: 1.45;">A written estimate before installation</p>
-          </div>
-
-          <div class="metric-cell">
-            <span class="eyebrow" style="font-size: 1.05rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.45rem; letter-spacing: 0.04em;">Bay Area Service</span>
-            <p class="metric-val" style="font-size: 0.92rem; color: var(--text-secondary); line-height: 1.45;">Local residential installation and support</p>
-          </div>
-        </div>
-     
-        <!-- Core Services -->
-    <section class="section">
+    <!-- Dark Inverse Section: The Single "Why AIR-N-TECH" -->
+    <section class="section section-dark" id="why-us">
       <div class="container">
-        <div class="grid-12">
-          <div class="col-4 section-sidebar">
-            <span class="eyebrow">Core Services</span>
-            <h2 class="section-title">Residential Comfort &amp; Commercial Systems</h2>
-            <p class="body-text">
-              From quiet home heat pump conversions to mission-critical commercial refrigeration, we provide licensed diagnostic repair, clean installations, and 7-day service across the Bay Area.
-            </p>
-            <div class="sidebar-action">
-              <a href="./services.html" class="btn btn-secondary">Explore all services</a>
-            </div>
+        <div class="section-header">
+          <div class="eyebrow eyebrow-light">Why AIR-N-TECH</div>
+          <h2 class="section-title text-light">Honest diagnostics & upfront pricing. Never commission-driven.</h2>
+          <p class="section-subtitle text-muted">
+            We operate on engineering principles rather than high-pressure sales quotas. Every recommendation is backed by empirical measurements.
+          </p>
+        </div>
+
+        <div class="pillar-grid">
+          <div class="pillar-card">
+            <div class="pillar-num">01</div>
+            <h3 class="pillar-title">Direct Master Diagnostics</h3>
+            <p class="pillar-text">Speak and work directly with certified HVAC technicians who understand the physics of airflow and refrigeration cycles.</p>
           </div>
-
-          <div class="col-8">
-            <div class="hairline-grid cols-2">
-              <article class="hairline-card">
-                <span class="card-num">01 / RESIDENTIAL</span>
-                <h3 class="card-title">Home Heating &amp; Cooling</h3>
-                <p class="card-desc">
-                  Accurate diagnostics, seasonal tune-ups, and right-sized inverter heat pump installations designed for quiet, balanced indoor comfort.
-                </p>
-                <div style="margin: 1.25rem 0; font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
-                  <div>— AC &amp; Furnace Diagnostics &amp; Repair</div>
-                  <div>— Inverter Heat Pumps &amp; Mini-Splits</div>
-                  <div>— Airflow Balancing &amp; Ductwork Redesign</div>
-                </div>
-                <a href="./services.html" class="text-link">Residential services &rarr;</a>
-              </article>
-
-              <article class="hairline-card">
-                <span class="card-num">02 / COMMERCIAL</span>
-                <h3 class="card-title">Facility HVAC &amp; Refrigeration</h3>
-                <p class="card-desc">
-                  Turnkey maintenance, emergency diagnostics, and equipment replacement for commercial operations that cannot afford downtime.
-                </p>
-                <div style="margin: 1.25rem 0; font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6;">
-                  <div>— Walk-In Coolers &amp; Freezers</div>
-                  <div>— Commercial Ice Machine Service</div>
-                  <div>— Rooftop Package Units (RTUs)</div>
-                </div>
-                <a href="./services.html" class="text-link">Commercial services &rarr;</a>
-              </article>
-            </div>
+          <div class="pillar-card">
+            <div class="pillar-num">02</div>
+            <h3 class="pillar-title">Transparent Upfront Scopes</h3>
+            <p class="pillar-text">Clear written quotes before work begins. No hidden line items, arbitrary fees, or surprise markups.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">03</div>
+            <h3 class="pillar-title">Code-Compliant & Energy-Efficient</h3>
+            <p class="pillar-text">Full compliance with California Title 24, EPA Section 608 Universal refrigerant standards, and municipal permit protocols.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">04</div>
+            <h3 class="pillar-title">Rapid Bay Area Dispatch</h3>
+            <p class="pillar-text">Strategic positioning throughout San Jose and the Peninsula enables prompt arrival for urgent climate control needs.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Client Reviews / Social Proof -->
-    <section class="section section-secondary">
+    <section class="section section-secondary" id="reviews">
       <div class="container">
-        <div class="grid-12">
-          <div class="col-4 section-sidebar">
-            <span class="eyebrow">Client Feedback</span>
-            <h2 class="section-title">Verified Google Reviews</h2>
-            <p class="body-text">
-              Real feedback from Bay Area homeowners and commercial facility managers who trust AIR-N-TECH for transparent diagnostics and clean installations.
-            </p>
-            <div style="margin-top: 1.5rem; display: flex; align-items: center; gap: 0.75rem;">
-              <div style="font-size: 1.5rem; font-weight: 700; color: var(--text-primary);">5.0</div>
-              <div>
-                <div style="color: #f59e0b; font-size: 0.9rem; letter-spacing: 0.1em;">★★★★★</div>
-                <div style="font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em;">Google Verified Rating</div>
-              </div>
-            </div>
-            <div class="sidebar-action">
-              <a href="./contact.html" class="btn btn-primary">Get an estimate</a>
+        <div class="section-header flex-header">
+          <div>
+            <div class="eyebrow">Client Feedback</div>
+            <h2 class="section-title">Verified Bay Area homeowners & property managers.</h2>
+          </div>
+          <div class="google-badge-wrap">
+            <a href="https://maps.app.goo.gl/G2eWdQkMdWsmMkSx5" target="_blank" rel="noopener noreferrer" class="google-rating-badge">
+              <span class="stars">★★★★★</span>
+              <span class="rating-val">5.0 Star Rating</span>
+              <span class="platform">Google Verified Business</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"AIR-N-TECH diagnosed our multi-zone heat pump system when another contractor suggested a total $18,000 replacement. They fixed the TXV valve and calibrated the airflow for a fraction of the cost."</p>
+            <div class="review-author">
+              <span class="author-name">David L.</span>
+              <span class="author-loc">Palo Alto, CA · Heat Pump Diagnostic</span>
             </div>
           </div>
-
-          <div class="col-8">
-            <div class="hairline-grid cols-2">
-              <article class="hairline-card">
-                <div style="color: #f59e0b; font-size: 0.85rem; letter-spacing: 0.1em; margin-bottom: 0.75rem;">★★★★★</div>
-                <p class="card-desc" style="font-size: 0.95rem; color: var(--text-primary); line-height: 1.5; margin-bottom: 1.25rem;">
-                  "Outstanding heat pump installation. They calculated our house load accurately, explained every line item, and finished on schedule. The house stays at an exact 70 degrees with whisper-quiet operation."
-                </p>
-                <div style="margin-top: auto; border-top: 1px solid var(--border-light); padding-top: 0.75rem;">
-                  <strong style="display: block; font-size: 0.9rem; color: var(--text-primary);">David L.</strong>
-                  <span style="font-size: 0.8rem; color: var(--text-muted);">San Mateo, CA · Heat Pump Conversion</span>
-                </div>
-              </article>
-
-              <article class="hairline-card">
-                <div style="color: #f59e0b; font-size: 0.85rem; letter-spacing: 0.1em; margin-bottom: 0.75rem;">★★★★★</div>
-                <p class="card-desc" style="font-size: 0.95rem; color: var(--text-primary); line-height: 1.5; margin-bottom: 1.25rem;">
-                  "Our AC stopped working on a Sunday during a heatwave. AIR-N-TECH arrived within two hours, quickly identified a bad capacitor, and didn't try to upsell a whole new system. Honest and professional."
-                </p>
-                <div style="margin-top: auto; border-top: 1px solid var(--border-light); padding-top: 0.75rem;">
-                  <strong style="display: block; font-size: 0.9rem; color: var(--text-primary);">Elena R.</strong>
-                  <span style="font-size: 0.8rem; color: var(--text-muted);">Fremont, CA · Emergency AC Repair</span>
-                </div>
-              </article>
-
-              <article class="hairline-card">
-                <div style="color: #f59e0b; font-size: 0.85rem; letter-spacing: 0.1em; margin-bottom: 0.75rem;">★★★★★</div>
-                <p class="card-desc" style="font-size: 0.95rem; color: var(--text-primary); line-height: 1.5; margin-bottom: 1.25rem;">
-                  "They service the walk-in coolers and ice machines for our restaurant. Dependable 7-day dispatch and transparent pricing every time. They are the only mechanical team we call."
-                </p>
-                <div style="margin-top: auto; border-top: 1px solid var(--border-light); padding-top: 0.75rem;">
-                  <strong style="display: block; font-size: 0.9rem; color: var(--text-primary);">Marcus T.</strong>
-                  <span style="font-size: 0.8rem; color: var(--text-muted);">San Francisco, CA · Commercial Refrigeration</span>
-                </div>
-              </article>
-
-              <article class="hairline-card">
-                <div style="color: #f59e0b; font-size: 0.85rem; letter-spacing: 0.1em; margin-bottom: 0.75rem;">★★★★★</div>
-                <p class="card-desc" style="font-size: 0.95rem; color: var(--text-primary); line-height: 1.5; margin-bottom: 1.25rem;">
-                  "Transitioned from an old furnace to a multi-zone mini split system. Clean aesthetic work, perfectly sealed ducts, and they handled all permit documentation seamlessly."
-                </p>
-                <div style="margin-top: auto; border-top: 1px solid var(--border-light); padding-top: 0.75rem;">
-                  <strong style="display: block; font-size: 0.9rem; color: var(--text-primary);">Karen W.</strong>
-                  <span style="font-size: 0.8rem; color: var(--text-muted);">San Jose, CA · Ductless Mini-Split</span>
-                </div>
-              </article>
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Replaced our aging rooftop AC unit with a high-efficiency package system. Fast turnaround, impeccable duct transitions, and neat electrical work. Excellent commercial contractor."</p>
+            <div class="review-author">
+              <span class="author-name">Elena R.</span>
+              <span class="author-loc">San Jose, CA · Commercial RTU Upgrade</span>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Punctual, clean, and extremely knowledgeable. They explained exactly why our furnace was short-cycling and resolved the issue on the spot. Highly recommended!"</p>
+            <div class="review-author">
+              <span class="author-name">Marcus K.</span>
+              <span class="author-loc">Fremont, CA · Furnace Repair & Tune-Up</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Dark Inverse Section: Why AIR-N-TECH -->
-    <section class="section section-dark">
+    <!-- Service Territory Directory -->
+    <section class="section" id="service-areas">
       <div class="container">
-        <div class="grid-12">
-          <div class="col-4 section-sidebar">
-            <span class="eyebrow eyebrow-inverse">Why AIR-N-TECH</span>
-            <h2 class="section-title title-inverse">Honest Diagnostics &amp; Upfront Pricing</h2>
-            <p class="body-text text-inverse-muted">
-              You work directly with licensed technicians—never commissioned salespeople. We provide accurate readings, line-item estimates, and 7-day availability across the Bay Area.
-            </p>
-          </div>
+        <div class="section-header">
+          <div class="eyebrow">Service Territory</div>
+          <h2 class="section-title">Serving 4 core regional zones across Northern California.</h2>
+          <p class="section-subtitle">
+            Prompt diagnostic visits and precision installations across Peninsula, South Bay, and East Bay corridors.
+          </p>
+        </div>
 
-          <div class="col-8">
-            <div class="hairline-grid cols-2 grid-dark">
-              <div class="hairline-card card-dark">
-                <span class="eyebrow eyebrow-inverse">Direct Dispatch</span>
-                <h3 class="card-title title-inverse">7-Day Coverage</h3>
-                <p class="card-desc text-inverse-muted">Operating Monday through Sunday, 7:00 AM to 7:00 PM, so commercial breakdowns and residential outages don't wait until Monday morning.</p>
-              </div>
-              <div class="hairline-card card-dark">
-                <span class="eyebrow eyebrow-inverse">Written Scope</span>
-                <h3 class="card-title title-inverse">Upfront Estimates</h3>
-                <p class="card-desc text-inverse-muted">Before any wrench turns, you receive a clear scope of work detailing parts, labor, warranty coverage, and exact pricing.</p>
-              </div>
-              <div class="hairline-card card-dark">
-                <span class="eyebrow eyebrow-inverse">Commercial &amp; Residential</span>
-                <h3 class="card-title title-inverse">Dual-Licensed Expertise</h3>
-                <p class="card-desc text-inverse-muted">From high-SEER residential split systems to low-temp walk-in freezers and commercial ice machines, our trucks carry instrumentation for both.</p>
-              </div>
-              <div class="hairline-card card-dark">
-                <span class="eyebrow eyebrow-inverse">Partner Program</span>
-                <h3 class="card-title title-inverse">Affiliate &amp; Property Accounts</h3>
-                <p class="card-desc text-inverse-muted">Dedicated dispatch priority and structured referral partnerships for property managers, general contractors, and facility directors.</p>
-              </div>
-            </div>
+        <div class="territory-grid">
+          <div class="territory-card">
+            <h3 class="territory-name">Peninsula & San Francisco</h3>
+            <p class="territory-cities">San Mateo, Redwood City, Palo Alto, Menlo Park, Burlingame, San Carlos, Mountain View</p>
+          </div>
+          <div class="territory-card">
+            <h3 class="territory-name">South Bay & Silicon Valley</h3>
+            <p class="territory-cities">San Jose, Santa Clara, Sunnyvale, Cupertino, Campbell, Los Gatos, Milpitas, Morgan Hill</p>
+          </div>
+          <div class="territory-card">
+            <h3 class="territory-name">East Bay</h3>
+            <p class="territory-cities">Fremont, Hayward, Union City, Newark, Oakland, Berkeley, San Leandro, Alameda</p>
+          </div>
+          <div class="territory-card">
+            <h3 class="territory-name">Tri-Valley & Hills</h3>
+            <p class="territory-cities">Pleasanton, Dublin, San Ramon, Livermore, Danville, Castro Valley</p>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- Service Areas Directory -->
-    <section class="section">
-      <div class="container">
-        <div class="grid-12">
-          <div class="col-4 section-sidebar">
-            <span class="eyebrow">Service Territory</span>
-            <h2 class="section-title">San Francisco Bay Area Coverage</h2>
-            <p class="body-text">
-              Strategically dispatched across the Peninsula, San Francisco, East Bay, and South Bay for rapid arrival windows.
-            </p>
-            <div class="sidebar-action">
-              <a href="./areas.html" class="btn btn-secondary">View area details</a>
-            </div>
-          </div>
-
-          <div class="col-8">
-            <div class="hairline-grid cols-4">
-              <a href="./areas.html" class="area-cell">
-                <span class="eyebrow">01</span>
-                <span class="area-title">San Francisco</span>
-              </a>
-              <a href="./areas.html" class="area-cell">
-                <span class="eyebrow">02</span>
-                <span class="area-title">Oakland</span>
-              </a>
-              <a href="./areas.html" class="area-cell">
-                <span class="eyebrow">03</span>
-                <span class="area-title">San Jose</span>
-              </a>
-              <a href="./areas.html" class="area-cell">
-                <span class="eyebrow">04</span>
-                <span class="area-title">Fremont</span>
-              </a>
-              <a href="./areas.html" class="area-cell">
-                <span class="eyebrow">05</span>
-                <span class="area-title">Hayward</span>
-              </a>
-              <a href="./areas.html" class="area-cell">
-                <span class="eyebrow">06</span>
-                <span class="area-title">Berkeley</span>
-              </a>
-              <a href="./areas.html" class="area-cell">
-                <span class="eyebrow">07</span>
-                <span class="area-title">Walnut Creek</span>
-              </a>
-              <a href="./areas.html" class="area-cell">
-                <span class="eyebrow">08</span>
-                <span class="area-title">San Mateo</span>
-              </a>
-            </div>
-          </div>
+        <div class="territory-footer">
+          <a href="./service-areas.html" class="inline-link">Explore complete service area list &rarr;</a>
         </div>
       </div>
     </section>
@@ -317,103 +255,70 @@
     <!-- Final Call to Action Band -->
     <section class="section section-secondary">
       <div class="container">
-        <div class="cta-banner">
-          <div>
-            <span class="eyebrow">Schedule Dispatch or Consultation</span>
-            <h2 class="section-title">Ready to Diagnose or Upgrade Your System?</h2>
+        <div class="cta-banner-box">
+          <div class="cta-content">
+            <div class="eyebrow">Consultation & Dispatch</div>
+            <h2 class="cta-title">Ready to Diagnose or Upgrade Your System?</h2>
+            <p class="cta-desc">
+              Schedule a technician diagnostic or request an upfront estimate for replacement and installation.
+            </p>
           </div>
-          <div class="btn-group">
+          <div class="cta-actions">
             <a href="./contact.html" class="btn btn-primary">Get an estimate</a>
-            <a href="tel:6504561114" class="btn btn-secondary">
-              <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-              </svg>
-              <span>(650) 456-1114</span>
-            </a>
+            <a href="tel:6504561114" class="btn btn-outline">(650) 456-1114</a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Site Footer (Rebalanced 4 / 2 / 3 / 3 Grid Split) -->
+  <!-- Site Footer -->
   <footer class="site-footer">
     <div class="container">
-      <div class="grid-12 footer-top">
-        
-        <!-- Col 1: Brand & License (4 Cols) -->
-        <div class="col-4">
-          <a href="./index.html" class="brand brand-inverse">AIR-N-TECH</a>
-          <p class="footer-desc">
-            Licensed residential and commercial heating, air conditioning, and heat pump solutions across the San Francisco Bay Area.
-          </p>
-          <p class="footer-license">CSLB Lic #1127003 · EPA Universal · Insured &amp; Bonded</p>
+      <div class="footer-grid">
+        <div class="footer-col brand-col">
+          <span class="footer-brand">AIR-N-TECH</span>
+          <p class="footer-summary">Licensed residential and commercial heating, ventilation, and air conditioning engineering across the Bay Area.</p>
+          <div class="footer-badge">Mon–Sun: 7:00 AM – 7:00 PM</div>
         </div>
 
-        <!-- Col 2: Navigation (2 Cols) -->
-        <div class="col-2">
-          <span class="eyebrow eyebrow-inverse">Navigation</span>
-          <ul class="footer-list">
-            <li><a href="./services.html">Services</a></li>
-            <li><a href="./installation.html">Installation</a></li>
-            <li><a href="./affiliate.html">Partners</a></li>
-            <li><a href="./areas.html">Service Areas</a></li>
-            <li><a href="./contact.html">Contact</a></li>
+        <div class="footer-col">
+          <h4 class="footer-heading">Services</h4>
+          <ul class="footer-links">
+            <li><a href="./services.html">Heat Pump Installation</a></li>
+            <li><a href="./services.html">AC Repair & Service</a></li>
+            <li><a href="./services.html">Furnace Heating Systems</a></li>
+            <li><a href="./commercial.html">Commercial Mechanical</a></li>
           </ul>
         </div>
 
-        <!-- Col 3: HVAC Solutions (3 Cols) -->
-        <div class="col-3">
-          <span class="eyebrow eyebrow-inverse">HVAC Solutions</span>
-          <ul class="footer-list">
-            <li><a href="./installation.html">Inverter Heat Pumps</a></li>
-            <li><a href="./installation.html">Ductless Mini-Splits</a></li>
-            <li><a href="./services.html">AC &amp; Heating Repair</a></li>
-            <li><a href="./services.html">Ductwork &amp; Air Quality</a></li>
-            <li><a href="./services.html">Commercial HVAC</a></li>
-            <li><a href="./services.html">Preventative Maintenance</a></li>
+        <div class="footer-col">
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="./about.html">About AIR-N-TECH</a></li>
+            <li><a href="./service-areas.html">Service Territory</a></li>
+            <li><a href="./contact.html">Request an Estimate</a></li>
+            <li><a href="https://maps.app.goo.gl/G2eWdQkMdWsmMkSx5" target="_blank" rel="noopener noreferrer">Google Reviews (5.0★)</a></li>
           </ul>
         </div>
 
-        <!-- Col 4: Direct Contact (3 Cols) -->
-        <div class="col-3">
-          <span class="eyebrow eyebrow-inverse">Direct Contact</span>
-          <ul class="footer-list">
-            <li>
-              <a href="tel:6504561114" class="footer-contact-item">
-                <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-                </svg>
-                <span>(650) 456-1114</span>
-              </a>
-            </li>
-            <li>
-              <a href="mailto:airntechpro@gmail.com" class="footer-contact-item">
-                <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect width="20" height="16" x="2" y="4" rx="2"/>
-                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-                </svg>
-                <span>airntechpro@gmail.com</span>
-              </a>
-            </li>
-            <li class="footer-contact-item footer-hours">
-              <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="10"/>
-                <polyline points="12 6 12 12 16 14"/>
-              </svg>
-              <span>Mon–Sun, 7:00 AM – 7:00 PM</span>
-            </li>
-          </ul>
+        <div class="footer-col contact-col">
+          <h4 class="footer-heading">Direct Contact</h4>
+          <p class="contact-item"><strong>Phone:</strong> <a href="tel:6504561114">(650) 456-1114</a></p>
+          <p class="contact-item"><strong>Email:</strong> <a href="mailto:airntechpro@gmail.com">airntechpro@gmail.com</a></p>
+          <p class="contact-item"><strong>San Jose HQ:</strong> 5403 Trade Winds Dr, San Jose, CA 95123</p>
         </div>
       </div>
 
-      <!-- Footer Bottom -->
       <div class="footer-bottom">
-        <span>&copy; 2026 AIR-N-TECH, Inc. All rights reserved.</span>
-        <span>Bay Area Heating &amp; Air Conditioning · CSLB #1127003</span>
+        <div class="footer-bottom-flex">
+          <span class="license-copy">CSLB Licensed & Insured · License #1127003</span>
+          <span class="copyright-copy">© 2026 AIR-N-TECH, Inc. All rights reserved.</span>
+        </div>
       </div>
     </div>
-  </footer> 
+  </footer>
 
+  <script src="js/main.js"></script>
 </body>
 </html>
